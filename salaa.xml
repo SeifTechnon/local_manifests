@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Local Manifest for Realme 7 (salaa / RMX2163)
+  Android : 12 (S)
+  Halium  : 12.0
+  Chipset : MediaTek Helio G95 (MT6853)
+-->
+<manifest>
+
+  <!-- Remote للـ GitHub -->
+  <remote name="github"
+          fetch="https://github.com/"
+          review="https://github.com/" />
+
+  <!-- ==========================================
+       Kernel Source — رسمي من Realme
+       Android 12 (S) — MediaTek Helio G95
+       محدّث من AndroidR لـ AndroidS
+       ========================================== -->
+  <project
+    name="realme-kernel-opensource/realme7_realme8_Narzo30_Narzo20pro-AndroidS-kernel-source"
+    path="kernel/realme/salaa"
+    remote="github"
+    revision="master"
+    clone-depth="1" />
+
+  <!-- ==========================================
+       Device Tree — يدعم RMX2163 ✅
+       ========================================== -->
+  <project
+    name="Matrixx-Devices/android_device_realme_salaa"
+    path="device/realme/salaa"
+    remote="github"
+    revision="lineage-20"
+    clone-depth="1" />
+
+  <!-- ==========================================
+       Vendor Blobs
+       أضف repo الـ vendor بعد استخراجه من هاتفك
+       ثم أزل التعليق
+       ========================================== -->
+  <!--
+  <project
+    name="YOUR_GITHUB_USERNAME/vendor_realme_salaa"
+    path="vendor/realme/salaa"
+    remote="github"
+    revision="main"
+    clone-depth="1" />
+  -->
+
+</manifest>
